@@ -35,7 +35,7 @@ I’ve contributed to Go Fiber, Homarr, and omniauth-google-id-token. Away from 
 
 </details>
 
-[Portfolio source](https://github.com/hotrungnhan/hotrungnhan.github.io/tree/source)
+[Portfolio source](https://github.com/hotrungnhan/hotrungnhan.github.io/tree/main)
 
 ## GitHub stats
 
