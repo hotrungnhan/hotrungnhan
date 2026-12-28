@@ -16,28 +16,15 @@
   <a href="https://www.linkedin.com/in/hotrungnhan/">LinkedIn</a>
 </p>
 
-I work with the people who use the software, build across the stack, and stay involved through rollout and production. I use AI to prototype and explore approaches, then verify the result in code and tests.
+I work with the people who use the software and stay involved through rollout and production.
 
-## Selected work
+## Tech stack
 
-| Project | What I worked on |
+| Area | Technologies |
 | --- | --- |
-| **Vodacom Mozambique** | Built across the Spin Wheel mini-app and its Java/Quarkus backend for players, prizes, and rewards. |
-| **Hubble.Build** | Owned backend services for a platform used by **160,000+ workers**. Query and index changes cut response times by **70% on the queries I tuned**. |
-| **Viva Leisure** | Built gym management tools with stakeholders and improved public pages to **90+ in PageSpeed Insights**. |
-| **Beep** | Built payment APIs and automated blue-green releases on AWS ECS. Deployments took **under five minutes with no downtime**. |
-
-[Explore the work timeline →](https://hotrungnhan.github.io/#experience)
-
-## What I’m building
-
-**Supra Note** is an offline-first workspace for notes, documents, spreadsheets, slides, and sketches. I started it to see how far I could take an idea with AI. It now has 100+ active users. [Open Supra Note →](https://supranote.app/)
-
-## Toolkit
-
-- **Backend** · Go, Java, Quarkus, Ruby on Rails, Node.js
-- **Web** · TypeScript, React, Next.js
-- **Data and delivery** · PostgreSQL, Redis, Kafka, AWS, Kubernetes
+| **Backend** | <img src="assets/stack/backend.svg" height="37" alt="Go, Java, Ruby, Rails, Node.js, TypeScript, and Python"> |
+| **Web** | <img src="assets/stack/web.svg" height="37" alt="React, Next.js, Vite, Tailwind CSS, Three.js, and Bun"> |
+| **Data & infrastructure** | <img src="assets/stack/infrastructure.svg" height="37" alt="PostgreSQL, Redis, MongoDB, AWS, Docker, Kubernetes, Cloudflare, and GitHub Actions"> |
 
 AWS Certified Solutions Architect – Professional · Bachelor of Software Engineering, UIT, VNU-HCM
 
@@ -49,3 +36,13 @@ I’ve contributed to Go Fiber, Homarr, and omniauth-google-id-token. Away from 
 </details>
 
 [Portfolio source](https://github.com/hotrungnhan/hotrungnhan.github.io/tree/source)
+
+## GitHub stats
+
+<p align="center">
+  <a href="https://github.com/hotrungnhan?tab=overview">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hotrungnhan&amp;theme=tokyonight" alt="GitHub contribution activity" width="100%">
+  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hotrungnhan&amp;theme=tokyonight" alt="GitHub stats from public activity" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hotrungnhan&amp;theme=tokyonight" alt="Public repositories by language" width="49%">
+</p>
