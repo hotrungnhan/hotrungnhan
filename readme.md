@@ -1,4 +1,4 @@
-### 👋 Hi there, I’m [Hồ Trung Nhân](https://nhan.tk)
+### 👋 Hi there, I’m [Hồ Trung Nhân](https://hotrungnhan.github.io/hotrungnhan/)
 
 Backend engineer from **Vietnam 🇻🇳**, self-taught, curious, and always building.
 
