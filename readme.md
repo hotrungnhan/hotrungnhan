@@ -1,54 +1,51 @@
-### 👋 Hi there, I’m [Hồ Trung Nhân](https://hotrungnhan.github.io/)
+<p align="center">
+  <a href="https://hotrungnhan.github.io/">
+    <img src="assets/mission-nhan.webp" alt="The Mission Nhan spacecraft above a blue planetary horizon" width="100%">
+  </a>
+</p>
 
-Backend engineer from **Vietnam 🇻🇳**, self-taught, curious, and always building.
+<h1 align="center">Hồ Trung Nhân</h1>
 
-I’m a **Typescript & Go & Ruby backend developer** who enjoys learning new technologies, contributing to open-source, and designing scalable systems.
+<p align="center"><strong>Forward Deployment Engineer</strong> · Ho Chi Minh City, Vietnam</p>
+<p align="center"><em>Give me AI and enough time. I’ll build a spaceship.</em></p>
 
----
+<p align="center">
+  <a href="https://hotrungnhan.github.io/"><strong>Launch the portfolio</strong></a> ·
+  <a href="https://hotrungnhan.github.io/resume.pdf">Download CV</a> ·
+  <a href="https://supranote.app/">Try Supra Note</a> ·
+  <a href="https://www.linkedin.com/in/hotrungnhan/">LinkedIn</a>
+</p>
 
-### 🌍 Open-Source Contributions
+I work with the people who use the software, build across the stack, and stay involved through rollout and production. I use AI to prototype and explore approaches, then verify the result in code and tests.
 
-Contributor to several open-source projects, including:
+## Selected work
 
-* **Go Fiber** – A fast, expressive Go REST API framework
-* **Homarr** – A customizable self-hosted dashboard
-* **omniauth-google-id-token** – A Ruby library for Google OAuth2 authentication in OmniAuth - A fork to fix all existing issue.
-* …and many other community projects
+| Project | What I worked on |
+| --- | --- |
+| **Vodacom Mozambique** | Built across the Spin Wheel mini-app and its Java/Quarkus backend for players, prizes, and rewards. |
+| **Hubble.Build** | Owned backend services for a platform used by **160,000+ workers**. Query and index changes cut response times by **70% on the queries I tuned**. |
+| **Viva Leisure** | Built gym management tools with stakeholders and improved public pages to **90+ in PageSpeed Insights**. |
+| **Beep** | Built payment APIs and automated blue-green releases on AWS ECS. Deployments took **under five minutes with no downtime**. |
 
----
+[Explore the work timeline →](https://hotrungnhan.github.io/#experience)
 
-### 🎯 About Me
+## What I’m building
 
-* 💼 Currently working with **Go** and **Ruby** on backend systems
-* 🌱 Constantly learning new tools, architectures, and frameworks
-* 💬 Feel free to ask me anything [here](https://github.com/hotrungnhan/hotrungnhan/issues)
+**Supra Note** is an offline-first workspace for notes, documents, spreadsheets, slides, and sketches. I started it to see how far I could take an idea with AI. It now has 100+ active users. [Open Supra Note →](https://supranote.app/)
 
----
+## Toolkit
 
-### 🎉 Interests
+- **Backend** · Go, Java, Quarkus, Ruby on Rails, Node.js
+- **Web** · TypeScript, React, Next.js
+- **Data and delivery** · PostgreSQL, Redis, Kafka, AWS, Kubernetes
 
-* 🎸 Playing musical instruments
-* 🎮 Gaming & eSports
-* 🖥️ Tech tinkering
-* 🍲 Exploring good food
+AWS Certified Solutions Architect – Professional · Bachelor of Software Engineering, UIT, VNU-HCM
 
----
+<details>
+<summary>Open source and outside work</summary>
 
-### 🛠 Languages & Tools
+I’ve contributed to Go Fiber, Homarr, and omniauth-google-id-token. Away from the keyboard, I like playing music, gaming, and finding good food.
 
-Go · Ruby · JavaScript · TypeScript · React
-Docker · Kubernetes · PostgreSQL · MongoDB · Firebase
+</details>
 
----
-
-📊 **GitHub Stats**
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=hotrungnhan&show_icons=true&include_all_commits=true&custom_title=Hồ%20Trung%20Nhân&theme=material-palenight" alt="HoTrungNhan's GitHub stats" />
-</a>
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hotrungnhan&layout=compact&theme=material-palenight&show_icons=true" />
-</a>
-
----
+[Portfolio source](https://github.com/hotrungnhan/hotrungnhan.github.io/tree/source)
